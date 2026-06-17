@@ -20,6 +20,7 @@
                             <?php endif; ?>
                         </select>
                         <button type="submit" class="btn-primary compact-button"><i class="fas fa-filter"></i> Filter</button>
+                        <a href="<?= BASEURL; ?>/pengelola/lapangan/create" class="btn-success compact-button" style="margin-left: auto;"><i class="fas fa-plus"></i> Tambah Lapangan</a>
                     </div>
                 </form>
                 <table class="data-table">
